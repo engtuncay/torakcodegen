@@ -161,7 +161,7 @@ public class OcmSql {
 		modEntityListCont.initCont();
 		modEntityListCont.openAsNonModal();
 		//McgSharedDialogs.showDialogSelectEntityClass();
-		EntityClazz selectedEntity = modEntityListCont.getEntitySelected();
+		EntityClazz selectedEntity = modEntityListCont.getCrudEntitySelected();
 
 		if (selectedEntity != null) {
 			//setClassSelected(selectedEntity.getClazz());

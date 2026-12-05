@@ -97,12 +97,12 @@ public class OccEntityListCont extends FxGenWindowContWindow<String, EntityClazz
 	}
 
 	@Override
-	public EntityClazz getEntitySelected() {
+	public EntityClazz getCrudEntitySelected() {
 		return entitySelected;
 	}
 
 	@Override
-	public void setEntitySelected(EntityClazz entitySelected) {
-		this.entitySelected = entitySelected;
+	public void setCrudEntitySelected(EntityClazz crudEntitySelected) {
+		this.entitySelected = crudEntitySelected;
 	}
 }

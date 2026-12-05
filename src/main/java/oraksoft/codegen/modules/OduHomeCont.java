@@ -702,7 +702,7 @@ public class OduHomeCont extends AbsFiModBaseCont implements IFiModCont {
 
   private void actBtnSelectClass1() {
     OccEntityListCont occEntityListCont = OcmSharedDialogs.showDialogSelectEntityClass();
-    EntityClazz selectedEntity = occEntityListCont.getEntitySelected();
+    EntityClazz selectedEntity = occEntityListCont.getCrudEntitySelected();
 
     if (selectedEntity != null) {
       setClassSelected1(selectedEntity.getClazz());
@@ -1004,7 +1004,7 @@ public class OduHomeCont extends AbsFiModBaseCont implements IFiModCont {
       tblServerList.activateExtensionFxTableSelectAndClose(fxSimpleContGen);
       fxSimpleContGen.openAsDialogSync(null, null);
 
-      selectedServer = fxSimpleContGen.getEntitySelected();
+      selectedServer = fxSimpleContGen.getCrudEntitySelected();
 
       if (selectedServer != null) {
         FxDialogShow.showPopInfo(selectedServer.getServer() + " server seçildi.");
