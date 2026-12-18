@@ -7,7 +7,7 @@ import org.jetbrains.annotations.NotNull;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiCollection;
 import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.core.FiTemplate;
+import ozpasyazilim.utils.core.FiSubsta;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fidborm.FiQugenCls;
 import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
@@ -113,7 +113,7 @@ public class OcmCsharp {
                 "\treturn fiColList;\n" +
                 "}";
 
-        String txGenTableColsMethod = FiTemplate.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
+        String txGenTableColsMethod = FiSubsta.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
         sbClassBody.append("\n").append(txGenTableColsMethod).append("\n");
 
         String tempGenTableColsTrans = "public static FiColList GenTableColsTrans() {\n\n" +
@@ -122,7 +122,7 @@ public class OcmCsharp {
                 "\treturn fiColList;\n" +
                 "}";
 
-        String txGenTableColsMethodTrans = FiTemplate.replaceParams(tempGenTableColsTrans
+        String txGenTableColsMethodTrans = FiSubsta.replaceParams(tempGenTableColsTrans
                 , Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAdditionTrans.toString()));
         sbClassBody.append("\n").append(txGenTableColsMethodTrans).append("\n");
 
@@ -139,7 +139,7 @@ public class OcmCsharp {
         fkbParamsMain.add("classBody", sbClassBody.toString());
 
         String templateMain = getTemplateFiColsClassWithInterface();
-        String txResult = FiTemplate.replaceParams(templateMain, fkbParamsMain);
+        String txResult = FiSubsta.replaceParams(templateMain, fkbParamsMain);
 
         getOccHomeCont().appendTextNewLine(txResult);
 

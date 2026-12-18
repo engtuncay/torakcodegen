@@ -139,7 +139,7 @@ public class OcmFiColJava {
                 "\n" +
                 "    }";
 
-        String txGenTableColsMethod = FiTemplate.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
+        String txGenTableColsMethod = FiSubsta.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
         sbClassBody.append("\n").append(txGenTableColsMethod);
 
         sbClassBody.append("\n\n");
@@ -360,7 +360,7 @@ public class OcmFiColJava {
                 "\treturn fiColList;\n" +
                 "}";
 
-        String txGenTableColsMethod = FiTemplate.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
+        String txGenTableColsMethod = FiSubsta.replaceParams(tempGenTableCols, Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAddition.toString()));
         sbClassBody.append("\n").append(txGenTableColsMethod).append("\n");
 
         String tempGenTableColsTrans = "public static FiColList genTableColsTrans() {\n\n" +
@@ -369,7 +369,7 @@ public class OcmFiColJava {
                 "\treturn fiColList;\n" +
                 "}";
 
-        String txGenTableColsMethodTrans = FiTemplate.replaceParams(tempGenTableColsTrans
+        String txGenTableColsMethodTrans = FiSubsta.replaceParams(tempGenTableColsTrans
                 , Fkb.bui().putKeyTos("fiColsAddition", sbFieldColsAdditionTrans.toString()));
         sbClassBody.append("\n").append(txGenTableColsMethodTrans).append("\n");
 
@@ -386,7 +386,7 @@ public class OcmFiColJava {
         fkbParamsMain.add("classBody", sbClassBody.toString());
 
         String templateMain = getTemplateFiColsClassWithInterface();
-        String txResult = FiTemplate.replaceParams(templateMain, fkbParamsMain);
+        String txResult = FiSubsta.replaceParams(templateMain, fkbParamsMain);
 
         getGcgHome().appendTextNewLine(txResult);
 
