@@ -12,7 +12,7 @@ import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.fiDbOrm.*;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.AbsFiModBaseCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiContainers.Fdr;

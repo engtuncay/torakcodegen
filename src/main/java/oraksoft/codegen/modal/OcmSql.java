@@ -19,7 +19,7 @@ import ozpasyazilim.utils.datatypes.FiMapList;
 import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fiDbOrm.*;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.persistence.Entity;

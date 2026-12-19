@@ -13,7 +13,7 @@ import ozpasyazilim.utils.entitysql.TutMetaEntSqlColTxKeyTypes;
 import ozpasyazilim.utils.fiDbOrm.RepoFkbJdbi;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiDbDataHelper;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.repoSql.RepoSqlColumn;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
