@@ -20,7 +20,7 @@ import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fidborm.*;
 import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.persistence.Entity;
 import javax.persistence.Table;

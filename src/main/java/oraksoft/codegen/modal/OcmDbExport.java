@@ -15,7 +15,7 @@ import ozpasyazilim.utils.gui.fxcomponents.FiDbDataHelper;
 import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.repoSql.RepoSqlColumn;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.ArrayList;
 import java.util.List;
