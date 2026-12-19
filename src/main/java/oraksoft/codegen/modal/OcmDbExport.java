@@ -2,10 +2,10 @@ package oraksoft.codegen.modal;
 
 import oraksoft.codegen.modules.OduHomeCont;
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.configmisc.FiConnConfig;
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiCollection;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiDbOrm.FiConnConfig;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiCollection;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.entitysql.EntSqlColumn;
 import ozpasyazilim.utils.entitysql.EntSqlTable;

@@ -1,7 +1,7 @@
 package oraksoft.codegen.modal;
 
-import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.core.FiXmlParser;
+import ozpasyazilim.utils.fiCores.FiString;
+import ozpasyazilim.utils.fiCores.FiXmlParser;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;

@@ -1,6 +1,6 @@
 package oraksoft.codegen.modal;
 
-import ozpasyazilim.utils.core.FiExcel;
+import ozpasyazilim.utils.fiCores.FiExcel;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFileGui;
 

@@ -4,7 +4,7 @@ import oraksoft.codegen.modules.OduHomeCont;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-import ozpasyazilim.utils.core.FiException;
+import ozpasyazilim.utils.fiCores.FiException;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import javax.swing.*;

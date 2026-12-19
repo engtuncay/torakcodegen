@@ -3,7 +3,7 @@ package oraksoft.codegen.modal;
 import oraksoft.codegen.entity.EntityClazz;
 import oraksoft.codegen.modules.OccEntityListCont;
 import oraksoft.codegen.modules.OduHomeCont;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.ficodegen.FiTypescriptHelper;
