@@ -2,7 +2,7 @@ package oraksoft.codegen.modal;
 
 import oraksoft.codegen.modules.OduHomeCont;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.FksList;
+import ozpasyazilim.utils.fiContainers.FksList;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.fiDbOrm.FiQugenCls;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;

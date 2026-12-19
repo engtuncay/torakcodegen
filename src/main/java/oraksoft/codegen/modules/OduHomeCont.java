@@ -7,7 +7,7 @@ import ozpasyazilim.utils.fiDbOrm.FiConnConfig;
 import oraksoft.codegen.entity.EntityClazz;
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.FksList;
+import ozpasyazilim.utils.fiContainers.FksList;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.fiDbOrm.*;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
