@@ -7,14 +7,14 @@ import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiCollection;
 import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.entitysql.EntSqlColumn;
-import ozpasyazilim.utils.entitysql.EntSqlTable;
-import ozpasyazilim.utils.entitysql.TutMetaEntSqlColTxKeyTypes;
+import ozpasyazilim.utils.fiEntities.entitysql.EntSqlColumn;
+import ozpasyazilim.utils.fiEntities.entitysql.EntSqlTable;
+import ozpasyazilim.utils.fiEntities.entitysql.TutMetaEntSqlColTxKeyTypes;
 import ozpasyazilim.utils.fiDbOrm.RepoFkbJdbi;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiDbDataHelper;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.repoSql.RepoSqlColumn;
+import ozpasyazilim.utils.fiRepoSql.RepoSqlColumn;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.ArrayList;

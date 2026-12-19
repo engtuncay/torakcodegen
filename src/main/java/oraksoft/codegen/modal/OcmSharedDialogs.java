@@ -1,6 +1,6 @@
 package oraksoft.codegen.modal;
 
-import ozpasyazilim.utils.entitysql.EntSqlTable;
+import ozpasyazilim.utils.fiEntities.entitysql.EntSqlTable;
 import oraksoft.codegen.modules.OccEntityListCont;
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.mikro.metadata.metaMikro.FicEntegre;

@@ -2,7 +2,7 @@ package oraksoft.codegen.modules;
 
 import oraksoft.codegen.entity.EntityClazz;
 import org.reflections.Reflections;
-import ozpasyazilim.utils.fidbanno.FiTable;
+import ozpasyazilim.utils.fiDbAnno.FiTable;
 import ozpasyazilim.utils.javafx.fxwindow.FxGenWindowContWindow;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
