@@ -10,17 +10,17 @@ import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.FksList;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.fidborm.*;
-import ozpasyazilim.utils.gui.components.ComboItemText;
-import ozpasyazilim.utils.gui.fxcomponents.*;
+import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.mvc.AbsFiModBaseCont;
-import ozpasyazilim.utils.mvc.IFiModCont;
+import ozpasyazilim.utils.javafx.mvc.AbsFiModBaseCont;
+import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.FicList;
-import ozpasyazilim.utils.fxwindow.FxSimpleContGen;
-import ozpasyazilim.utils.fxwindow.FxSimpleDialog;
-import ozpasyazilim.utils.fxwindow.FiDialogMetaType;
+import ozpasyazilim.utils.javafx.fxwindow.FxSimpleContGen;
+import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
+import ozpasyazilim.utils.javafx.fxwindow.FiDialogMetaType;
 
 
 import java.io.File;

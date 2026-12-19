@@ -2,7 +2,7 @@ package oraksoft.codegen.modal;
 
 import ozpasyazilim.utils.core.FiExcel;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
-import ozpasyazilim.utils.gui.fxcomponents.FiFileGui;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFileGui;
 
 import java.io.File;
 import java.util.List;

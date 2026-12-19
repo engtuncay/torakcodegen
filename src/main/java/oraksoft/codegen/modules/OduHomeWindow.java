@@ -1,8 +1,9 @@
 package oraksoft.codegen.modules;
 
 import javafx.scene.layout.Pane;
-import ozpasyazilim.utils.gui.fxcomponents.*;
-import ozpasyazilim.utils.mvc.IFiModView;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxMigHp;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxMigPane;
+import ozpasyazilim.utils.javafx.mvc.IFiModView;
 
 public class OduHomeWindow implements IFiModView {
 

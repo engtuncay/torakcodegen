@@ -3,8 +3,8 @@ package oraksoft.codegen.modules;
 import oraksoft.codegen.entity.EntityClazz;
 import org.reflections.Reflections;
 import ozpasyazilim.utils.fidbanno.FiColTable;
-import ozpasyazilim.utils.fxwindow.FiAbsTableWindowCont;
-import ozpasyazilim.utils.mvc.IFxTableSelectionCont;
+import ozpasyazilim.utils.javafx.fxwindow.FiAbsTableWindowCont;
+import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.util.ArrayList;

@@ -18,7 +18,7 @@ import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.datatypes.FiMapList;
 import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fidborm.*;
-import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

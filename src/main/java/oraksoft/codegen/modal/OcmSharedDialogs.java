@@ -6,10 +6,10 @@ import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.mikro.metadata.metaMikro.FicEntegre;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.fxwindow.FxSimpleTableWindowCont;
-import ozpasyazilim.utils.fxwindow.FxSimpleDialog;
-import ozpasyazilim.utils.fxwindow.FiDialogMetaType;
-import ozpasyazilim.utils.gui.fxcomponents.FiFxWindow;
+import ozpasyazilim.utils.javafx.fxwindow.FxSimpleTableWindowCont;
+import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
+import ozpasyazilim.utils.javafx.fxwindow.FiDialogMetaType;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFxWindow;
 
 import java.util.List;
 

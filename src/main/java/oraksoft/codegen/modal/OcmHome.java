@@ -1,6 +1,6 @@
 package oraksoft.codegen.modal;
 
-import ozpasyazilim.utils.gui.fxcomponents.FxTextArea;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTextArea;
 
 /**
  * Mcg : Orak Code Gen. Modal (Home Module)

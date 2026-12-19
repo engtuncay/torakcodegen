@@ -2,7 +2,7 @@ package oraksoft.codegen.modal;
 
 import oraksoft.codegen.modules.OduHomeCont;
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 
 public class OcmShared {
     public static boolean checkAndSetupActiveServerJdbi(OduHomeCont modHome) {

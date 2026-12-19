@@ -10,9 +10,9 @@ import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.core.FiSubsta;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fidborm.FiQugenCls;
-import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
-import ozpasyazilim.utils.fxwindow.FxSimpleDialog;
-import ozpasyazilim.utils.fxwindow.FiDialogMetaType;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
+import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
+import ozpasyazilim.utils.javafx.fxwindow.FiDialogMetaType;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.FicList;
 

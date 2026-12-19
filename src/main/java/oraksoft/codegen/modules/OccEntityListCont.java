@@ -3,9 +3,9 @@ package oraksoft.codegen.modules;
 import oraksoft.codegen.entity.EntityClazz;
 import org.reflections.Reflections;
 import ozpasyazilim.utils.fidbanno.FiTable;
-import ozpasyazilim.utils.fxwindow.FxGenWindowContWindow;
-import ozpasyazilim.utils.mvc.IFxTableSelectionCont;
-import ozpasyazilim.utils.mvc.IFiModCont;
+import ozpasyazilim.utils.javafx.fxwindow.FxGenWindowContWindow;
+import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
+import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.table.FiCol;
 
 import javax.persistence.Entity;
