@@ -4,7 +4,7 @@ import oraksoft.codegen.entity.EntityClazz;
 import oraksoft.codegen.modules.OccEntityListCont;
 import oraksoft.codegen.modules.OduHomeCont;
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.ficodegen.FiTypescriptHelper;
 import ozpasyazilim.utils.ficols.FicRfcCoding;
