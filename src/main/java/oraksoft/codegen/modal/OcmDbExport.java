@@ -10,7 +10,7 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.entitysql.EntSqlColumn;
 import ozpasyazilim.utils.entitysql.EntSqlTable;
 import ozpasyazilim.utils.entitysql.TutMetaEntSqlColTxKeyTypes;
-import ozpasyazilim.utils.fidborm.RepoFkbJdbi;
+import ozpasyazilim.utils.fiDbOrm.RepoFkbJdbi;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiDbDataHelper;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.log.Loghelper;

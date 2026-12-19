@@ -9,12 +9,12 @@ import ozpasyazilim.utils.core.FiCollection;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.core.FiSubsta;
 import ozpasyazilim.utils.datatypes.Fkb;
-import ozpasyazilim.utils.fidborm.FiQugenCls;
+import ozpasyazilim.utils.fiDbOrm.FiQugenCls;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
 import ozpasyazilim.utils.javafx.fxwindow.FiDialogMetaType;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
 
 public class OcmCsharp {
 

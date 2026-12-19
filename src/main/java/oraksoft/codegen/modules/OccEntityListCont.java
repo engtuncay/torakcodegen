@@ -6,7 +6,7 @@ import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.javafx.fxwindow.FxGenWindowContWindow;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import javax.persistence.Entity;
 import javax.persistence.Table;

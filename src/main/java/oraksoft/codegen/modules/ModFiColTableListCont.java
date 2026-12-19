@@ -5,7 +5,7 @@ import org.reflections.Reflections;
 import ozpasyazilim.utils.fidbanno.FiColTable;
 import ozpasyazilim.utils.javafx.fxwindow.FiAbsTableWindowCont;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.ArrayList;
 import java.util.HashSet;

@@ -8,8 +8,8 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.ficodegen.FiTypescriptHelper;
 import ozpasyazilim.utils.ficols.FicRfcCoding;
-import ozpasyazilim.utils.fidborm.FiField;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 
 import java.util.List;

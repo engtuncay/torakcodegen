@@ -1,7 +1,7 @@
 package oraksoft.codegen.metas;
 
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 public class FiColsMetaTableExcel {
 

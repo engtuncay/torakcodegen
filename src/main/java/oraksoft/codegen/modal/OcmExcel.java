@@ -4,13 +4,13 @@ import oraksoft.codegen.modules.OduHomeCont;
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.FksList;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
-import ozpasyazilim.utils.fidborm.FiQugenCls;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiQugenCls;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFileGui;
 import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
 import ozpasyazilim.utils.windows.FiWinUtils;
 
 import java.io.File;

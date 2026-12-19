@@ -8,14 +8,14 @@ import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.datatypes.FksList;
 import ozpasyazilim.utils.ficodegen.FiCodeGen;
 import ozpasyazilim.utils.fidbanno.FiIdGenerationType;
-import ozpasyazilim.utils.fidborm.FiColsMetaTable;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
-import ozpasyazilim.utils.fidborm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiColsMetaTable;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFileGui;
 import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.io.File;
 import java.util.List;
@@ -155,8 +155,8 @@ public class OcmFiColJava {
 
     public static @NotNull String getTemplateFiColsClass() {
 
-        String templateMain = "import ozpasyazilim.utils.table.FiCol;\n" +
-                "import ozpasyazilim.utils.table.OzColType;\n" +
+        String templateMain = "import ozpasyazilim.utils.fiDbOrm.FiCol;\n" +
+                "import ozpasyazilim.utils.fiDbOrm.OzColType;\n" +
                 "import ozpasyazilim.utils.table.FiColList;\n" +
                 "import ozpasyazilim.utils.fidbanno.FiIdGenerationType;\n" +
                 "\n" +
@@ -170,8 +170,8 @@ public class OcmFiColJava {
 
     public static @NotNull String getTemplateFiColsClassWithInterface() {
 
-        String templateMain = "import ozpasyazilim.utils.table.FiCol;\n" +
-                "import ozpasyazilim.utils.table.OzColType;\n" +
+        String templateMain = "import ozpasyazilim.utils.fiDbOrm.FiCol;\n" +
+                "import ozpasyazilim.utils.fiDbOrm.OzColType;\n" +
                 "import ozpasyazilim.utils.table.FiColList;\n" +
                 "import ozpasyazilim.utils.fidbanno.FiIdGenerationType;\nimport ozpasyazilim.utils.fidborm.IFiTableMeta;\n" +
                 "\n" +
