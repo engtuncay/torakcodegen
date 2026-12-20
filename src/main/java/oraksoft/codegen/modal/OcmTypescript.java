@@ -7,7 +7,7 @@ import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiContainers.Fks;
 import ozpasyazilim.utils.fiCodegen.FiTypescriptHelper;
-import ozpasyazilim.utils.fimetas.ficUtils.FicRfcCoding;
+import ozpasyazilim.utils.fiMetas.ficUtils.FicRfcCoding;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
